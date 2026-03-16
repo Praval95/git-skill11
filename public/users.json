@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice.j@example.com",
+    "phone": "555-0101"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bsmith@example.com",
+    "phone": "555-0102"
+  },
+  {
+    "id": 3,
+    "name": "Carol Williams",
+    "email": "cwilliams@example.com",
+    "phone": "555-0103"
+  },
+  {
+    "id": 4,
+    "name": "David Brown",
+    "email": "david.b@example.com",
+    "phone": "555-0104"
+  },
+  {
+    "id": 5,
+    "name": "Eve Davis",
+    "email": "eve.d@example.com",
+    "phone": "555-0105"
+  },
+  {
+    "id": 6,
+    "name": "Frank Miller",
+    "email": "frank.m@example.com",
+    "phone": "555-0106"
+  }
+]
